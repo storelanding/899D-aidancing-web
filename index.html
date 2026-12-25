@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AiDancing — AI dance video maker | App on Google Play</title>
+<meta name="description" content="Create AI dance videos on Android: pick a dance template, choose a character or use your own photo, then watch, save and share the finished video.">
+<meta name="google-play-app" content="app-id=com.ai.dancing.generator.video">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AiDancing — AI dance video maker | App on Google Play">
+<meta property="og:description" content="Pick a dance, choose a character or use your own photo, and get a finished AI dance video to save and share.">
+<meta property="og:image" content="assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "AiDancing",
+  "operatingSystem": "Android",
+  "applicationCategory": "VideoApplication",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ai.dancing.generator.video",
+  "author": { "@type": "Organization", "name": "ANTAI Studio" },
+  "description": "AI dance video maker: pick a dance template, choose a character or use your own photo, and get a finished video to watch, save and share."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is AiDancing?", "acceptedAnswer": { "@type": "Answer", "text": "AiDancing is an Android app that turns dance templates into finished videos with AI. Pick a dance, choose a character or use your own photo, and the app renders a clip you can watch, save and share." } },
+    { "@type": "Question", "name": "Do I need my own photo?", "acceptedAnswer": { "@type": "Answer", "text": "No. Every dance can be performed by a ready-made character. Your photo is optional — it swaps the character for you, after a quick crop check." } },
+    { "@type": "Question", "name": "How long does a video take?", "acceptedAnswer": { "@type": "Answer", "text": "Rendering runs in the background: start a dance and keep browsing. A notification opens the result when it is ready, and jobs keep going if you leave the screen." } },
+    { "@type": "Question", "name": "Where do my videos go?", "acceptedAnswer": { "@type": "Answer", "text": "Everything you create lands in My Videos with its status. From there you can watch it, favorite it, delete it, or open it in the editor." } },
+    { "@type": "Question", "name": "What do credits do?", "acceptedAnswer": { "@type": "Answer", "text": "Each video uses credits from your wallet. The cost depends on the dance's length and is shown before you confirm. A failed video refunds its credits." } },
+    { "@type": "Question", "name": "Can I earn more credits?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — watch a short rewarded ad to earn credits, and your balance tops up daily when you run short. Rewards refresh every day." } },
+    { "@type": "Question", "name": "Is AiDancing free?", "acceptedAnswer": { "@type": "Answer", "text": "You can download AiDancing on Google Play. Creating videos uses credits from your wallet, and you can earn more credits inside the app; the library, editor and community are part of the app." } },
+    { "@type": "Question", "name": "Who can see my photos and posts?", "acceptedAnswer": { "@type": "Answer", "text": "Photos you submit are used only to build your video and are deleted automatically within 7 days. Community posts appear after review, and you manage them from your profile." } },
+    { "@type": "Question", "name": "What do I need to start?", "acceptedAnswer": { "@type": "Answer", "text": "An Android phone and an internet connection: templates are previewed and videos are rendered for you. Cropping and checking a photo happens on the device." } },
+    { "@type": "Question", "name": "How do I contact support?", "acceptedAnswer": { "@type": "Answer", "text": "Write to pro.antdev@gmail.com — for questions, bug reports, feedback or data deletion requests." } }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <img src="assets/icon.svg" width="34" height="34" alt="AiDancing icon">
+      AiDancing
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="policies.html">Privacy</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://play.google.com/store/apps/details?id=com.ai.dancing.generator.video">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86a1 1 0 0 0-1.5.86z"/></svg>
+      Download
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="container">
+    <div class="hero-copy">
+      <span class="eyebrow">Android app · Available on Google Play</span>
+      <h1>Create <span class="hl">AI dance videos</span> in minutes</h1>
+      <p class="hero-sub">Pick a dance template and a character — or drop in your own photo — and AiDancing renders a finished video you can watch, save and share. No editing skills needed.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ai.dancing.generator.video">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86a1 1 0 0 0-1.5.86z"/></svg>
+          Get it on Google Play
+        </a>
+        <a class="btn btn-ghost" href="#features">See features</a>
+      </div>
+      <ul class="hero-chips">
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Made for Android</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No editing skills needed</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Use your own photo</li>
+        <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Community to share</li>
+      </ul>
+    </div>
+    <div class="hero-phones" aria-hidden="false">
+      <div class="phone phone-main">
+        <img src="assets/img/screen-home.webp" width="412" height="915" alt="AiDancing home screen with a grid of dance templates" fetchpriority="high">
+      </div>
+      <div class="phone phone-back">
+        <img src="assets/img/screen-result.webp" width="412" height="915" alt="AiDancing result screen with a finished dance video and Save, Share and Edit actions" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HIGHLIGHTS ============ -->
+<section class="highlights reveal" aria-label="Highlights">
+  <div class="container">
+    <div class="highlights-grid">
+      <div class="highlight-card">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg></span>
+        <h3>Preview first</h3>
+        <p>Watch the full dance with sound before you spend a single credit.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></span>
+        <h3>Be the dancer</h3>
+        <p>Use a ready-made character or put your own photo into the dance.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></span>
+        <h3>Finish and share</h3>
+        <p>Save the video, trim it, add text, or post it to the community.</p>
+      </div>
+      <div class="highlight-card">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+        <h3>Runs in background</h3>
+        <p>Start a video and keep browsing — a notification opens it when ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section id="why" class="reveal">
+  <div class="container">
+    <div class="why-box">
+      <div>
+        <span class="eyebrow">Why AiDancing</span>
+        <h2>A dance video without the dance desk</h2>
+        <p class="lead">Dance videos usually mean filming, trimming and syncing to music — skills and time most people don't have. AiDancing flips it around: choose a dance, choose who performs it, and the app does the rest. Every template shows its length and cost up front, so you always know what a video takes before you start. When it's done, the video is yours to keep, edit and share.</p>
+      </div>
+      <ul>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> No timeline, no keyframes — pick a template and confirm.</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Preview any dance with sound before spending a credit.</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Your photo gets a quick check before anything is sent.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Features</span>
+      <h2>Everything a dance video needs</h2>
+      <p>From the first preview to the final post — six things AiDancing does for you.</p>
+    </div>
+
+    <!-- F1: templates -->
+    <div class="feature-row reveal">
+      <div class="feature-copy">
+        <span class="eyebrow">Templates</span>
+        <h3>Preview every dance before you create</h3>
+        <p>The home screen is a wall of dance templates: trending picks, dance styles, solo and duo moves, and seasonal sets. Open any template to watch the full clip on loop with sound, and see its length and what it costs right on the card. Heart the ones you love — browsing never costs a credit.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Trending, dance styles, solo and duo, and seasonal groups</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Full preview with sound, plus duration and cost on every card</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Favorites keep your dances one tap away</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="phone">
+          <img src="assets/img/screen-template.webp" width="412" height="915" alt="Template detail screen playing a dance preview with a timeline and a Choose character button" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- F2: characters -->
+    <div class="feature-row flip reveal">
+      <div class="feature-copy">
+        <span class="eyebrow">Characters</span>
+        <h3>Pick a character in a few taps</h3>
+        <p>Every dance can be performed by a ready-made character. Browse them by style — cartoon, robot, animals or 3D — press and hold any card for a large preview, and heart the characters you like. Your pick carries straight into the dance you were viewing, so the flow never starts over.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Characters grouped by style: cartoon, robot, animals, 3D</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Press and hold for a large preview</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Favorited dancers stay saved for next time</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="phone">
+          <img src="assets/img/screen-characters.webp" width="412" height="915" alt="Choose character screen with style filters and a grid of dance characters" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- F3: own photo -->
+    <div class="feature-row reveal">
+      <div class="feature-copy">
+        <span class="eyebrow">Your photo</span>
+        <h3>Put yourself in the dance</h3>
+        <p>Prefer to be the dancer? Take a portrait with the camera or pick one from your library. Frame a single face in the guide, adjust the crop with simple controls, and the app checks the photo before you continue — nothing is spent until the picture passes the check.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Use the camera or choose an existing photo</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Crop, zoom and reposition until the face fits</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> An automatic check runs before any credit is used</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="phone">
+          <img src="assets/img/screen-photo.webp" width="412" height="915" alt="Crop and check screen framing a portrait photo with adjustment controls" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- F4: result -->
+    <div class="feature-row flip reveal">
+      <div class="feature-copy">
+        <span class="eyebrow">Result</span>
+        <h3>Get a finished video, ready to share</h3>
+        <p>When rendering finishes you get a looping video with sound: watch it, save the file to your device, or send it on. If the face doesn't look right, retry with another character on the same dance — the template stays put. Every video you make is kept in My Videos.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Watch, loop, and save the video to your device</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Share it, or try another character on the same dance</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Everything you create stays in your library</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="phone">
+          <img src="assets/img/screen-result.webp" width="412" height="915" alt="Result screen with the finished video and Save, Share, Edit and Post actions" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- F5: editor -->
+    <div class="feature-row reveal">
+      <div class="feature-copy">
+        <span class="eyebrow">Editor</span>
+        <h3>Trim and add text before you post</h3>
+        <p>A built-in editor lets you cut a video down to the part you love: drag the trim handles to set the start and end, then place text — style, color and position included — over the moment you choose. Undo is there if you change your mind, and exporting keeps the original safe.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Frame-level trim with start and end handles</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Text with style, color and draggable placement</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Undo up to 100 steps — the original stays untouched</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="phone">
+          <img src="assets/img/screen-editor.webp" width="412" height="915" alt="Video editor screen with a trim timeline and text tool" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <!-- F6: community -->
+    <div class="feature-row flip reveal">
+      <div class="feature-copy">
+        <span class="eyebrow">Community</span>
+        <h3>Watch the community dance</h3>
+        <p>The Community tab is a swipeable feed of dances made with AiDancing. Like what you love, share a post with a public link, or tap Use template to try the exact same dance. Post your own video with an optional caption — it appears publicly after a quick review.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Latest and Featured feeds, one swipe apart</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Like, share, hide, block or report any post</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Use template starts the same dance in one tap</li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <div class="phone">
+          <img src="assets/img/screen-community.webp" width="412" height="915" alt="Community feed screen with a dancing video post and like and share actions" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORE FEATURES ============ -->
+<section id="more" class="reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">And more</span>
+      <h2>Small things that keep it fun</h2>
+      <p>A library, a wallet, search and notifications — the quiet helpers behind every video.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="mini-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>
+        <h3>My Videos library</h3>
+        <p>Every video you create stays in one library with its status, plus favorites for characters and dance templates.</p>
+      </div>
+      <div class="mini-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 7V5a2 2 0 0 0-2-2H5v14"/><rect x="7" y="9" width="14" height="12" rx="2"/><path d="M17 14h.01"/></svg></span>
+        <h3>Credits wallet</h3>
+        <p>Videos cost credits from your wallet. Earn extra by watching a short ad, and your balance tops up daily.</p>
+      </div>
+      <div class="mini-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+        <h3>Smart search</h3>
+        <p>Find a dance by name in seconds, with recent searches and sort options to match your mood.</p>
+      </div>
+      <div class="mini-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+        <h3>Ready notifications</h3>
+        <p>Keep browsing while a video renders — a notification opens the result the moment it's ready.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how-it-works" class="reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">How it works</span>
+      <h2>Three steps to your first video</h2>
+      <p>From open to shared in a few minutes — no editing desk required.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Pick a dance</h3>
+        <p>Browse templates or search by name, preview the move with sound, and check its length and cost.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>Choose who dances</h3>
+        <p>Select a character, or use your own photo — framed, cropped and checked before you continue.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Watch, save, share</h3>
+        <p>The video renders in the background. Save it to your device, edit it, or post it to the community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MADE FOR ============ -->
+<section id="made-for" class="reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Made for</span>
+      <h2>Who AiDancing is for</h2>
+      <p>If you make videos for fun, for a feed, or just to see yourself dance — this is your app.</p>
+    </div>
+    <div class="audience-grid">
+      <div class="audience-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.5"/></svg></span>
+        <h3>Makers without a desk</h3>
+        <p>Turn a dance idea into a finished clip without a timeline, keyframes or sync work — the app handles the craft.</p>
+      </div>
+      <div class="audience-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+        <h3>Selfie dancers</h3>
+        <p>Want to see yourself move? One photo becomes the performer — no studio, no camera skills, no second take.</p>
+      </div>
+      <div class="audience-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8L4 8.8h6.1z"/></svg></span>
+        <h3>Trend chasers</h3>
+        <p>Trending and seasonal templates keep your feed fresh, and Use template copies any move you spot in the community.</p>
+      </div>
+      <div class="audience-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8a5 5 0 1 0-10 0c0 5-3 6-3 6h16s-3-1-3-6"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+        <h3>Friends who share</h3>
+        <p>Post your creations to the community, like other people's videos, and swap dances back and forth.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section id="screens" class="reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">Screens</span>
+      <h2>A look inside the app</h2>
+      <p>Swipe through the real screens — from the first template to your finished video.</p>
+    </div>
+    <div class="gallery-scroll">
+      <figure class="shot">
+        <div class="phone"><img src="assets/img/screen-home.webp" width="412" height="915" alt="Home screen with dance templates and groups" loading="lazy" decoding="async"></div>
+        <figcaption>Browse dance templates</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="assets/img/screen-result.webp" width="412" height="915" alt="Result screen with the finished video" loading="lazy" decoding="async"></div>
+        <figcaption>Your finished video</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="assets/img/screen-library.webp" width="412" height="915" alt="My Videos library screen" loading="lazy" decoding="async"></div>
+        <figcaption>My Videos library</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="assets/img/screen-post.webp" width="412" height="915" alt="Create post screen with video picker and caption" loading="lazy" decoding="async"></div>
+        <figcaption>Post to the community</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="phone"><img src="assets/img/screen-wallet.webp" width="412" height="915" alt="Wallet screen with credit balance" loading="lazy" decoding="async"></div>
+        <figcaption>Credits wallet</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIVACY & CONTROL ============ -->
+<section id="privacy-quick" class="reveal">
+  <div class="container">
+    <div class="privacy-band">
+      <span class="eyebrow">Privacy &amp; control</span>
+      <h2>Your photos stay yours</h2>
+      <ul>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Only the photos you choose are used — the camera and library open only when a feature needs them.</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Photos you upload are deleted automatically within 7 days.</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Your data is never sold, and never used to train AI models.</li>
+        <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Delete everything by email at any time — completed within 30 days.</li>
+      </ul>
+      <p class="note">Full details, rights and contacts: <a href="policies.html">Privacy Policy</a> · delete your data: <a href="policies.html#delete-data">#delete-data</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" class="reveal">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions, answered</h2>
+      <p>Everything people ask before their first dance video.</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>What is AiDancing?</summary>
+        <p>AiDancing is an Android app that turns dance templates into finished videos with AI. Pick a dance, choose a character or use your own photo, and the app renders a clip you can watch, save and share.</p>
+      </details>
+      <details>
+        <summary>Do I need my own photo?</summary>
+        <p>No. Every dance can be performed by a ready-made character. Your photo is optional — it swaps the character for you, after a quick crop check.</p>
+      </details>
+      <details>
+        <summary>How long does a video take?</summary>
+        <p>Rendering runs in the background: start a dance and keep browsing. A notification opens the result when it is ready, and jobs keep going if you leave the screen.</p>
+      </details>
+      <details>
+        <summary>Where do my videos go?</summary>
+        <p>Everything you create lands in My Videos with its status. From there you can watch it, favorite it, delete it, or open it in the editor.</p>
+      </details>
+      <details>
+        <summary>What do credits do?</summary>
+        <p>Each video uses credits from your wallet. The cost depends on the dance's length and is shown before you confirm. A failed video refunds its credits.</p>
+      </details>
+      <details>
+        <summary>Can I earn more credits?</summary>
+        <p>Yes — watch a short rewarded ad to earn credits, and your balance tops up daily when you run short. Rewards refresh every day.</p>
+      </details>
+      <details>
+        <summary>Is AiDancing free?</summary>
+        <p>You can download AiDancing on Google Play. Creating videos uses credits from your wallet, and you can earn more credits inside the app; the library, editor and community are part of the app.</p>
+      </details>
+      <details>
+        <summary>Who can see my photos and posts?</summary>
+        <p>Photos you submit are used only to build your video and are deleted automatically within 7 days. Community posts appear after review, and you manage them from your profile.</p>
+      </details>
+      <details>
+        <summary>What do I need to start?</summary>
+        <p>An Android phone and an internet connection: templates are previewed and videos are rendered for you. Cropping and checking a photo happens on the device.</p>
+      </details>
+      <details>
+        <summary>How do I contact support?</summary>
+        <p>Write to <a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a> — for questions, bug reports, feedback or data deletion requests.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="reveal">
+  <div class="container">
+    <div class="cta-band">
+      <img class="cta-icon" src="assets/icon.svg" width="64" height="64" alt="AiDancing icon">
+      <h2>Your next dance video is one tap away</h2>
+      <p>Download AiDancing on Google Play, pick a dance and make your first video today.</p>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.ai.dancing.generator.video">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86a1 1 0 0 0-1.5.86z"/></svg>
+        Get it on Google Play
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a class="brand" href="index.html">
+          <img src="assets/icon.svg" width="34" height="34" alt="AiDancing icon">
+          AiDancing
+        </a>
+        <p>AI dance videos from templates, characters or your own photo. An Android app by ANTAI Studio.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#how-it-works">How it works</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Policies</h3>
+        <ul>
+          <li><a href="policies.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Use</a></li>
+          <li><a href="policies.html#delete-data">Delete your data</a></li>
+          <li><a href="mailto:pro.antdev@gmail.com">pro.antdev@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ANTAI Studio. All rights reserved.</span>
+      <span>Cover photos: <a href="https://www.pexels.com/">Pexels</a> &amp; <a href="https://unsplash.com/">Unsplash</a></span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
